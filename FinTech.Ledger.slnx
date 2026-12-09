@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FinTech.Ledger.Api/FinTech.Ledger.Api.csproj" />
+  <Project Path="FinTech.Ledger.Application/FinTech.Ledger.Application.csproj" />
+  <Project Path="FinTech.Ledger.Domain/FinTech.Ledger.Domain.csproj" />
+  <Project Path="FinTech.Ledger.Infrastructure/FinTech.Ledger.Infrastructure.csproj" />
+  <Project Path="FinTech.Ledger.UnitTests/FinTech.Ledger.UnitTests.csproj" />
+</Solution>
